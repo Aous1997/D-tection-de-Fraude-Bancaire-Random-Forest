@@ -1,0 +1,4 @@
+kaggle/input/*.zip
+kaggle/
+*.csv
+data/
